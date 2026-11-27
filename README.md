@@ -2,6 +2,10 @@
 
 A front-end shopping website built using **HTML, CSS, and JavaScript**.
 
+## 🌐 Live Demo
+
+[Visit BroStore](https://notrudra15-sing.github.io/Shopping-Cart-System/)
+
 ## ✨ Features
 
 - Product listing with images and prices
@@ -18,12 +22,14 @@ A front-end shopping website built using **HTML, CSS, and JavaScript**.
 - JavaScript
 - Remix Icon
 
-## 🚀 How to Run
+## 🚀 How to Run Locally
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/notrudra15-sing/Shopping-Cart-System.git
    ```
+
 2. Open the project folder.
 3. Open `index.html` in your browser.
 
